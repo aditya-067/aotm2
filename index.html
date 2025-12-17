@@ -4,18 +4,163 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+
 </head>
 <style>
-    img{
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap");
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "poppins",sans-serif;
+}
+
+body h1{
+    color: #282f59;
+}
+body p{
+    color: #7c7c7c;
+}
+body a {
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+:root{
+   --gradient-1 :linear-gradient(to bottom right, rgb(107, 107, 255), blue);
+
+--gradient-2 : linear-gradient(to bottom right, rgb(80, 80, 255), rgb(253, 119, 119));
+
+--gradient-3 :  linear-gradient(to bottom right, rgb(255, 207, 145),rgb(255, 111, 92));
+
+--gradient-4 : linear-gradient(to bottom right, #2af598, #009efd);
+
+ 
+}
+
+header {
+    background-image: url("img/header-bg.png");
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-size : cover;
+}
+
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    padding: 10px 50px;
+    align-items: center;
+}
+
+.navbar ul {
+    flex: 1;
+    text-align: right;
+}
+
+.navbar ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 25px;
+}
+
+/* .navbar ul li a {
+    text-decoration: none;
+    color: whitesmoke;
+} */
+
+.logo {
+    width: 150px;
+}
+
+.ctn{
+    padding: 10px 20px;
+    background:  linear-gradient(to bottom right, rgb(255, 207, 145),rgb(255, 111, 92));
+    border-radius: 50px;
 
 
-        width: 50%;
-        margin: auto;
-        text-align: center;
-    }
+}
+
+.ctn:hover {
+    background:  linear-gradient(to bottom right, rgb(255, 111, 92),rgb(255, 207, 145));
+
+;
+}
+
+
+.row {
+    display: flex;
+    align-items: center;
+    padding: 5rem;
+}
+
+.header-content .hero-img {
+    flex-basis: 50%;
+    padding: 5rem;
+}
+.header-content h1 {
+    font-size: 7vmin;
+    margin-bottom: 30px;
+    margin-top: 7rem;
+    text-shadow: 2px 2px 3px white;
+    /* color: #4642ff; */
+}
+.header-content p {
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 3px white;
+}
+.learnmore {
+    padding: 10px 20px;
+    border: 1px solid tomato;
+    border-radius: 50px;
+    color: tomato;
+    margin-right: 30px;
+
+}
+
+.learnmore:hover{
+    background: linear-gradient(to bottom right, rgb(255, 207, 145),rgb(255, 111, 92));
+ ;
+ border: none;
+ color: whitesmoke;
+
+} 
+.hero-img img {
+    margin-left: 80px;
+    margin-top: 100px;
+}
 </style>
 <body>
-    <h1>Under Constraction</h1>
-    <img src="img/27663-seriously-why-bother-to-work-hard-featured-image-op.jpg" alt="">
+    <header>
+        <nav class="navbar">
+            <img src="img/space-satellite_11748028.png" alt="" class="logo" > 
+            <ul class="nav-list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Importance</a></li>
+                <li><a href="#">Benefits</a></li>
+                <li><a href="#">Challenges</a></li>
+                 <li><a class="ctn" href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="row">
+            <div class="header-content">
+                <h1>satellite internet in india</h1>
+                <p>Satellite internet in India is rapidly expanding, using both Indian (ISRO) and private satellites (Starlink, OneWeb, Jio) to bring broadband to remote areas, driven by government policy for digital inclusion, with players like Starlink launching services but facing regulatory hurdles and higher costs compared to terrestrial options, aiming to bridge the digital divide for education, healthcare, and defense. </p>
+                <a href="#" class="learnmore">Learn More</a>
+                <a href="#" class="ctn">Contact Us</a>
+            </div>
+            <div class="hero-img">
+                <img src="img/hero-img.svg" alt="">
+            </div>
+        </div>
+    </header>
 </body>
 </html>
