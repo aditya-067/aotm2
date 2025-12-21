@@ -32,7 +32,7 @@ body a {
 }
 
 :root{
-   --gradient-1 :linear-gradient(to bottom right, rgb(107, 107, 255), blue);
+  --gradient-1 :linear-gradient(to bottom right, rgb(107, 107, 255), blue);
 
 --gradient-2 : linear-gradient(to bottom right, rgb(80, 80, 255), rgb(253, 119, 119));
 
@@ -44,7 +44,7 @@ body a {
 }
 
 header {
-    background-image: url("img/header-bg.png");
+    background-image: url("images/header-bg.png");
     background-repeat: no-repeat;
     min-height: 100vh;
     background-size : cover;
@@ -77,7 +77,7 @@ header {
 } */
 
 .logo {
-    width: 150px;
+    width: 70px;
 }
 
 .ctn{
@@ -135,12 +135,104 @@ header {
 .hero-img img {
     margin-left: 80px;
     margin-top: 100px;
+    animation: scaleup 6s ease-in-out infinite;
+}
+
+.services {
+    margin-top: 80px;
+}
+
+.container {
+    padding: 3rem;
+    display: flex;
+}
+
+.grid-wrapper,.services-content {
+    flex-basis: 50%;
+}
+
+.grid-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,auto));
+    grid-gap: 3em;
+    padding: 2rem;
+}
+.grid-box{
+    /* background: darkslategray; */
+    height: 200px;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.438);
+}
+
+.grid-box img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+    animation: scaleup 6s ease-in-out infinite;
+}
+.grid-box h1{
+    color: whitesmoke;
+    font-weight: 500;
+    font-size: 15px;
+}
+.mobileapp{
+    background:var(--gradient-1);
+}
+
+.webdesign {
+    background:var(--gradient-2);
+    margin-top: 30px;
+    
+}
+.marketing {
+  background: var(--gradient-3);
+}
+.branding{
+    background:var(--gradient-4);
+     margin-top: 30px;
+}
+
+.services-content {
+    padding: 3rem;
+    position: relative;
+}
+.services-content h1 {
+    font-size: 6vmin;
+    margin-bottom: 30px;
+}
+.services-content p {
+    padding-right: 6rem;
+    margin-bottom: 30px;
+}
+.circle img {
+    position: absolute;
+    top: -10%;
+    left: -0%;
+    width: 750px;
+    z-index: -1;
+    animation: scaleup 6s ease-in-out infinite;
+}
+
+@keyframes scaleup {
+    0%{
+        transform: scale(1.2);
+    }
+    50%{
+        transform: scale(1);
+    }
+    100%{
+        transform: scale(1.2);
+    }
 }
 </style>
 <body>
     <header>
         <nav class="navbar">
-            <img src="img/space-satellite_11748028.png" alt="" class="logo" > 
+            
+            <img src="images/space-satellite_11748028.png" alt="" class="logo" > 
+           <span style="color: whitesmoke; margin-top: 30px; font-size: 15px; font-weight: 700;"> Satellite Internet </span>
             <ul class="nav-list">
                 <li><a href="#">Home</a></li>
                 <li><a href="#">About</a></li>
@@ -158,9 +250,39 @@ header {
                 <a href="#" class="ctn">Contact Us</a>
             </div>
             <div class="hero-img">
-                <img src="img/hero-img.svg" alt="">
+                <img src="images/hero-img.svg" alt="">
             </div>
         </div>
     </header>
+    <section class="services">
+        <div class="container">
+            <div class="grid-wrapper">
+                <div class="grid-box mobileapp">
+                    <img src="images/space-satellite_11748028.png"  alt="">
+                    <h1>Bridging the Digital Divide</h1>
+                </div>
+                <div class="grid-box webdesign">
+                    <img src="images/space-satellite_11748028.png"  alt="">
+                    <h1>Economic Growth & Digital Empowerment</h1>
+                </div>
+                <div class="grid-box marketing">
+                    <img src="images/space-satellite_11748028.png"   alt="">
+                    <h1>National Security & Defence</h1>
+                </div>
+                <div class="grid-box branding">
+                    <img src="images/space-satellite_11748028.png"  alt="">
+                    <h1>Disaster Management</h1>
+                </div>
+            </div>
+            <div class="services-content">
+                <div class="circle">
+                    <img src="images/circle.svg" alt="">
+                </div>
+                <h1>Key Importance Areas</h1>
+                <p>Satellite internet is crucial for India to achieve digital inclusion, bridging the urban-rural divide by bringing broadband to remote areas, islands, and terrains where terrestrial networks fail, thus boosting economic growth, e-governance, education (telemedicine), and disaster resilience, while also providing critical secure communication for defense, aligning with national goals like India's Digital India vision and Viksit Bharat 2047. </p>
+                <a href="#" class="ctn">Learn more</a>
+            </div>
+        </div>
+    </section>
 </body>
 </html>
