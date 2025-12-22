@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+</head>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap");
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "poppins",sans-serif;
+    overflow-x: hidden;
+}
+
+body h1{
+    color: #282f59;
+}
+body p{
+    color: #7c7c7c;
+}
+body a {
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+:root{
+  --gradient-1 :linear-gradient(to bottom right, rgb(107, 107, 255), blue);
+
+--gradient-2 : linear-gradient(to bottom right, rgb(80, 80, 255), rgb(253, 119, 119));
+
+--gradient-3 :  linear-gradient(to bottom right, rgb(255, 207, 145),rgb(255, 111, 92));
+
+--gradient-4 : linear-gradient(to bottom right, #2af598, #009efd);
+
+ 
+}
+
+header {
+    background-image: url("images/header-bg.png");
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-size : cover;
+}
+
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    padding: 10px 50px;
+    align-items: center;
+}
+
+.navbar ul {
+    flex: 1;
+    text-align: right;
+}
+
+.navbar ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 25px;
+}
+
+/* .navbar ul li a {
+    text-decoration: none;
+    color: whitesmoke;
+} */
+
+.logo {
+    width: 70px;
+}
+
+.ctn{
+    padding: 10px 20px;
+    background:  linear-gradient(to bottom right, rgb(255, 207, 145),rgb(255, 111, 92));
+    border-radius: 50px;
+
+
+}
+
+.ctn:hover {
+    background:  linear-gradient(to bottom right, rgb(255, 111, 92),rgb(255, 207, 145));
+
+;
+}
+
+
+.row {
+    display: flex;
+    align-items: center;
+    padding: 5rem;
+}
+
+.header-content .hero-img {
+    flex-basis: 50%;
+    padding: 5rem;
+}
+.header-content h1 {
+    font-size: 7vmin;
+    margin-bottom: 30px;
+    margin-top: 7rem;
+    text-shadow: 2px 2px 3px white;
+    /* color: #4642ff; */
+}
+.header-content p {
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 3px white;
+}
+.learnmore {
+    padding: 10px 20px;
+    border: 1px solid tomato;
+    border-radius: 50px;
+    color: tomato;
+    margin-right: 30px;
+
+}
+
+.learnmore:hover{
+    background: linear-gradient(to bottom right, rgb(255, 207, 145),rgb(255, 111, 92));
+ ;
+ border: none;
+ color: whitesmoke;
+
+} 
+.hero-img img {
+    margin-left: 80px;
+    margin-top: 100px;
+    animation: scaleup 6s ease-in-out infinite;
+}
+
+.services {
+    margin-top: 80px;
+}
+
+.container {
+    padding: 3rem;
+    display: flex;
+}
+
+.grid-wrapper,.services-content {
+    flex-basis: 50%;
+}
+
+.grid-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,auto));
+    grid-gap: 3em;
+    padding: 2rem;
+}
+.grid-box{
+    /* background: darkslategray; */
+    height: 200px;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.438);
+     transition: transform 0.5s ease-in-out ;
+}
+
+.grid-box img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+    animation: scaleup 6s ease-in-out infinite;
+}
+.grid-box h1{
+    color: whitesmoke;
+    font-weight: 500;
+    font-size: 15px;
+}
+.mobileapp{
+    background:var(--gradient-1);
+}
+
+.webdesign {
+    background:var(--gradient-2);
+    margin-top: 30px;
+    
+}
+.marketing {
+  background: var(--gradient-3);
+}
+.branding{
+    background:var(--gradient-4);
+     margin-top: 30px;
+}
+
+.services-content {
+    padding: 3rem;
+    position: relative;
+}
+.services-content h1 {
+    font-size: 6vmin;
+    margin-bottom: 30px;
+}
+.services-content p {
+    padding-right: 6rem;
+    margin-bottom: 30px;
+}
+.circle img {
+    position: absolute;
+    top: -10%;
+    left: -0%;
+    width: 750px;
+    z-index: -1;
+    animation: scaleup 6s ease-in-out infinite;
+}
+.numbers h1 {
+    font-size: 40px;
+    padding: 2rem;
+}
+.numbers {
+    margin-top: 100px;
+}
+.numbers .num-text {
+    font-size: 40px;
+    padding-left: 5rem;
+    padding-right: 50%;
+}
+.numbers p {
+    padding-left: 5rem;
+    padding-right: 50%;
+}
+
+.mockup-img {
+    flex-basis: 50%;
+}
+.mockup-img img {
+    max-width: 100%;
+    margin: 20px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.329);
+    border-radius: 10px;
+
+}
+.hpyClients{
+    background: var(--gradient-1);
+}
+.prjcompleted
+{
+    background: var(--gradient-2);
+    margin-top: 30px;
+}
+.runnigprj{
+    background: var(--gradient-3);
+}
+.designs{
+    background: var(--gradient-4);
+    margin-top: 30px;
+}
+.numbers .grid-box h2 {
+    color: whitesmoke;
+    font-weight: 400;
+    margin-top: 5px;
+    font-size: 10px;
+}
+.numbers .grid-box h1{
+    font-size: 20px;
+   
+    
+ 
+}
+.numbers .grid-box {
+    transition: transform 0.5s ease-in-out ;
+}
+ .grid-box:hover{
+    transform: translateY(-30px);
+}
+@keyframes scaleup {
+    0%{
+        transform: scale(1.2);
+    }
+    50%{
+        transform: scale(1);
+    }
+    100%{
+        transform: scale(1.2);
+    }
+}
+
+body.dark-theme{
+    background-color: #0f172a;
+}
+
+body.dark-theme h1,
+body.dark-theme h2{
+    color: #eaebe5;
+    text-shadow: none;
+}
+
+body.dark-theme p{
+    color: #cbd5e1;
+    text-shadow: none;
+}
+
+body.dark-theme header{
+    background-blend-mode: multiply;
+    background-color: #020617;
+}
+
+body.dark-theme .navbar{
+    background: rgba(2,6,23,0.8);
+}
+
+body.dark-theme .grid-box{
+    box-shadow: 2px 2px 12px rgba(0,0,0,0.8);
+}
+
+body.dark-theme .services-content a.ctn,
+body.dark-theme .learnmore{
+    color: white;
+}
+
+body.dark-theme .learnmore{
+    border-color: #38bdf8;
+}
+
+body.dark-theme .learnmore:hover{
+    background: #38bdf8;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 20px;
+    }
+
+    .navbar .logo {
+        margin-bottom: 10px;
+    }
+
+    .navbar span {
+        display: block;
+        margin: 10px 0 15px 0;
+        text-align: center;
+        font-size: 16px !important;
+    }
+
+    .navbar ul {
+        flex: unset;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        margin: 0;
+    }
+
+    .navbar ul li {
+        display: block;
+        margin: 8px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .navbar ul li a,
+    .navbar ul li a.ctn {
+        display: block;
+        width: 90%;
+        margin: 0 auto;
+        padding: 10px 0;
+    }
+
+    
+    #themeToggle {
+        margin-top: 10px;
+        width: 50px;
+        text-align: center;
+    }
+
+  
+    .row {
+        flex-direction: column;
+        padding: 2rem 1rem;
+    }
+
+    .header-content h1 {
+        font-size: 6vmin !important;
+        margin-top: 2rem !important;
+        text-align: center;
+    }
+
+    .header-content p {
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    .hero-img img {
+        margin: 20px auto 0;
+        display: block;
+        width: 80%;
+        height: auto;
+    }
+
+    
+    .container {
+        flex-direction: column;
+        padding: 1.5rem;
+    }
+
+    .grid-wrapper {
+        grid-template-columns: 1fr !important;
+        grid-gap: 2rem;
+        padding: 1rem;
+    }
+
+    .services-content {
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+
+    .services-content p {
+        padding-right: 0 !important;
+    }
+
+    .circle img {
+        display: none;
+    }
+
+
+    .numbers .num-text,
+    .numbers p {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+        text-align: center;
+    }
+
+    .mockup-img img {
+        margin: 20px auto;
+        display: block;
+        width: 90%;
+        height: auto;
+    }
+
+
+    .learnmore,
+    .ctn {
+        width: 90%;
+        max-width: 250px;
+        margin: 10px auto;
+        display: block;
+        padding: 10px 0;
+    }
+
+
+    .grid-box h1 {
+        font-size: 14px !important;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 20px;
+        position: relative;
+    }
+
+    .navbar .logo {
+        margin-bottom: 10px;
+    }
+
+    .navbar span {
+        display: block;
+        margin: 10px 0;
+        text-align: center;
+        font-size: 16px !important;
+    }
+
+    .navbar ul {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        align-items: center;
+    }
+
+    .navbar ul li {
+        margin: 8px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .navbar ul li a,
+    .navbar ul li a.ctn {
+        display: block;
+        width: 90%;
+        margin: 0 auto;
+        padding: 10px 0;
+    }
+
+  
+    #themeToggle {
+        margin: 10px 0;
+        width: 50px;
+        text-align: center;
+    }
+
+    .row {
+        flex-direction: column;
+        padding: 2rem 1rem;
+    }
+
+    .header-content h1 {
+        font-size: 6vmin !important;
+        margin-top: 2rem !important;
+        text-align: center;
+    }
+
+    .header-content p {
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    .hero-img img {
+        margin: 20px auto 0;
+        display: block;
+        width: 80%;
+        height: auto;
+    }
+
+    .container {
+        flex-direction: column;
+        padding: 1.5rem;
+    }
+
+    .grid-wrapper {
+        grid-template-columns: 1fr !important;
+        grid-gap: 2rem;
+        padding: 1rem;
+    }
+
+    .services-content {
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+
+    .services-content p {
+        padding-right: 0 !important;
+    }
+
+    .circle img {
+        display: none;
+    }
+
+    
+    .numbers .num-text,
+    .numbers p {
+        padding: 1rem;
+        text-align: center;
+    }
+
+    .mockup-img img {
+        margin: 20px auto;
+        display: block;
+        width: 90%;
+        height: auto;
+    }
+
+
+    .learnmore,
+    .ctn {
+        width: 90%;
+        max-width: 250px;
+        margin: 10px auto;
+        display: block;
+        padding: 10px 0;
+        text-align: center;
+    }
+
+   
+    .grid-box h1 {
+        font-size: 14px !important;
+    }
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   background: var(--gradient-4);
+   color: whitesmoke;
+   text-align: center;
+   width: 100%;
+   height: 100px;
+    
+}
+.nav-list li:hover{
+    background: linear-gradient(to bottom right, rgb(255, 207, 145),rgb(255, 111, 92));
+    color: whitesmoke;
+    border-radius: 10px;
+   
+}
+
+</style>
+<body>
+    <header>
+        <nav class="navbar">
+
+            
+            
+            <img src="images/space-satellite_11748028.png" alt="" class="logo" > 
+           <span style="color: whitesmoke; margin-top: 30px; font-size: 15px; font-weight: 700;"> Satellite Internet </span>
+            <ul class="nav-list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Importance</a></li>
+                <li><a href="#">Benefits</a></li>
+                <li><a href="#">Challenges</a></li>
+                 <li><a class="ctn" href="#">Contact Us</a></li>
+
+                   <li>
+    <a href="#" id="themeToggle" class="ctn">
+        <i class="fa fa-moon-o"></i>
+    </a>
+</li>
+            </ul>
+
+          
+        </nav>
+        <div class="row">
+            <div class="header-content">
+                <h1>Why it's a Game-Changer for India</h1>
+                <p>satellite internet isn't just about internet; it's about comprehensive development, security, and strategic depth for India in the digital age, despite challenges like initial affordability.   </p>
+                <a href="#" class="learnmore">Learn More</a>
+                <a href="#" class="ctn">Contact Us</a>
+            </div>
+            <div class="hero-img">
+                <img src="images/hero-img.svg" alt="">
+            </div>
+        </div>
+    </header>
+    <section class="services">
+        <div class="container">
+            <div class="grid-wrapper">
+                <div class="grid-box mobileapp">
+                    <img src="images/image-152.webp"  alt="">
+                    <h1>Strategic & Sectoral Applications</h1>
+                </div>
+                <div class="grid-box webdesign">
+                    <img src="images/noEAzayEjjRPL83fj0wbN28aGo.webp"  alt="">
+                    <h1>Overcomes Geography</h1>
+                </div>
+                <div class="grid-box marketing">
+                    <img src="images/Picture-709748091-1.webp"   alt="">
+                    <h1>Scalability & Speed</h1>
+                </div>
+                <div class="grid-box branding">
+                    <img src="images/Untitled-24-1.webp"  alt="">
+                    <h1>Policy Alignment</h1>
+                </div>
+            </div>
+            <div class="services-content">
+                <div class="circle">
+                    <img src="images/circle.svg" alt="">
+                </div>
+                <h1>Key Importance Areas</h1>
+                <p>Satellite internet is crucial for India to achieve digital inclusion, bridging the urban-rural divide by bringing broadband to remote areas, islands, and terrains where terrestrial networks fail, thus boosting economic growth, e-governance, education (telemedicine), and disaster resilience, while also providing critical secure communication for defense, aligning with national goals like India's Digital India vision and Viksit Bharat 2047. </p>
+                <a href="#" class="ctn">Learn more</a>
+            </div>
+        </div>
+    </section>
+    
+    <section class="numbers">
+        <h1 class="num-text">Key Challenges</h1>
+       
+        <div class="container">
+            <div class="grid-wrapper">
+                <div class="grid-box hpyClients" style="height: auto;">
+                    <h1>Cost & Affordability</h1>
+                    <h2>High equipment and monthly fees (e.g., Starlink) price out many rural Indians, who have cheaper terrestrial options.</h2>
+                </div>
+                <div class="grid-box prjcompleted" style="height: auto;">
+                    <h1>Regulatory & Spectrum Issues</h1>
+                    <h2>Disagreements between TRAI, DoT, and companies (like Jio opposing administrative allocation for Starlink/OneWeb) delay policy, with debates over pricing (AGR vs. free/auction) and licensing terms.</h2>
+                </div>
+                <div class="grid-box runnigprj " style="height: auto;">
+                    <h1>Competition with Terrestrial Networks</h1>
+                    <h2 >Existing providers argue satellite services create an uneven playing field, leading to legal challenges over spectrum allocation.</h2>
+                </div>
+                <div class="grid-box designs" style="height: auto;">
+                    <h1>Digital Divide</h1>
+                    <h2>Even with satellites, the hurdle of affordable devices (smartphones) and digital literacy remains significant for universal access. </h2>
+                </div>
+            </div>
+            <div class="mockup-img"></div>
+            <img src="images/satellite-internet-with-ISL-architecture.jpg" style="height: 500px; margin-top: 300px;">
+        </div>
+    </section>
+
+    <footer>
+    Created By Aditya
+</footer>
+
+    <script>
+    const toggleBtn = document.getElementById("themeToggle");
+
+    toggleBtn.addEventListener("click", function(e){
+        e.preventDefault();
+        document.body.classList.toggle("dark-theme");
+
+        const icon = toggleBtn.querySelector("i");
+        if(document.body.classList.contains("dark-theme")){
+            icon.classList.remove("fa-moon-o");
+            icon.classList.add("fa-sun-o");
+        } else {
+            icon.classList.remove("fa-sun-o");
+            icon.classList.add("fa-moon-o");
+        }
+    });
+</script>
+</body>
+</html>
