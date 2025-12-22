@@ -18,6 +18,7 @@
 
 body {
     font-family: "poppins",sans-serif;
+    overflow-x: hidden;
 }
 
 body h1{
@@ -164,6 +165,7 @@ header {
     text-align: center;
     border-radius: 5px;
     box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.438);
+     transition: transform 0.5s ease-in-out ;
 }
 
 .grid-box img {
@@ -214,7 +216,66 @@ header {
     z-index: -1;
     animation: scaleup 6s ease-in-out infinite;
 }
+.numbers h1 {
+    font-size: 40px;
+    padding: 2rem;
+}
+.numbers {
+    margin-top: 100px;
+}
+.numbers .num-text {
+    font-size: 40px;
+    padding-left: 5rem;
+    padding-right: 50%;
+}
+.numbers p {
+    padding-left: 5rem;
+    padding-right: 50%;
+}
 
+.mockup-img {
+    flex-basis: 50%;
+}
+.mockup-img img {
+    max-width: 100%;
+    margin: 20px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.329);
+    border-radius: 10px;
+
+}
+.hpyClients{
+    background: var(--gradient-1);
+}
+.prjcompleted
+{
+    background: var(--gradient-2);
+    margin-top: 30px;
+}
+.runnigprj{
+    background: var(--gradient-3);
+}
+.designs{
+    background: var(--gradient-4);
+    margin-top: 30px;
+}
+.numbers .grid-box h2 {
+    color: whitesmoke;
+    font-weight: 400;
+    margin-top: 5px;
+    font-size: 10px;
+}
+.numbers .grid-box h1{
+    font-size: 20px;
+   
+    
+ 
+}
+.numbers .grid-box {
+    transition: transform 0.5s ease-in-out ;
+}
+ .grid-box:hover{
+    transform: translateY(-30px);
+}
 @keyframes scaleup {
     0%{
         transform: scale(1.2);
@@ -226,10 +287,343 @@ header {
         transform: scale(1.2);
     }
 }
+
+body.dark-theme{
+    background-color: #0f172a;
+}
+
+body.dark-theme h1,
+body.dark-theme h2{
+    color: #eaebe5;
+    text-shadow: none;
+}
+
+body.dark-theme p{
+    color: #cbd5e1;
+    text-shadow: none;
+}
+
+body.dark-theme header{
+    background-blend-mode: multiply;
+    background-color: #020617;
+}
+
+body.dark-theme .navbar{
+    background: rgba(2,6,23,0.8);
+}
+
+body.dark-theme .grid-box{
+    box-shadow: 2px 2px 12px rgba(0,0,0,0.8);
+}
+
+body.dark-theme .services-content a.ctn,
+body.dark-theme .learnmore{
+    color: white;
+}
+
+body.dark-theme .learnmore{
+    border-color: #38bdf8;
+}
+
+body.dark-theme .learnmore:hover{
+    background: #38bdf8;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 20px;
+    }
+
+    .navbar .logo {
+        margin-bottom: 10px;
+    }
+
+    .navbar span {
+        display: block;
+        margin: 10px 0 15px 0;
+        text-align: center;
+        font-size: 16px !important;
+    }
+
+    .navbar ul {
+        flex: unset;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        margin: 0;
+    }
+
+    .navbar ul li {
+        display: block;
+        margin: 8px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .navbar ul li a,
+    .navbar ul li a.ctn {
+        display: block;
+        width: 90%;
+        margin: 0 auto;
+        padding: 10px 0;
+    }
+
+    
+    #themeToggle {
+        margin-top: 10px;
+        width: 50px;
+        text-align: center;
+    }
+
+  
+    .row {
+        flex-direction: column;
+        padding: 2rem 1rem;
+    }
+
+    .header-content h1 {
+        font-size: 6vmin !important;
+        margin-top: 2rem !important;
+        text-align: center;
+    }
+
+    .header-content p {
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    .hero-img img {
+        margin: 20px auto 0;
+        display: block;
+        width: 80%;
+        height: auto;
+    }
+
+    
+    .container {
+        flex-direction: column;
+        padding: 1.5rem;
+    }
+
+    .grid-wrapper {
+        grid-template-columns: 1fr !important;
+        grid-gap: 2rem;
+        padding: 1rem;
+    }
+
+    .services-content {
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+
+    .services-content p {
+        padding-right: 0 !important;
+    }
+
+    .circle img {
+        display: none;
+    }
+
+
+    .numbers .num-text,
+    .numbers p {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+        text-align: center;
+    }
+
+    .mockup-img img {
+        margin: 20px auto;
+        display: block;
+        width: 90%;
+        height: auto;
+    }
+
+
+    .learnmore,
+    .ctn {
+        width: 90%;
+        max-width: 250px;
+        margin: 10px auto;
+        display: block;
+        padding: 10px 0;
+    }
+
+
+    .grid-box h1 {
+        font-size: 14px !important;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 20px;
+        position: relative;
+    }
+
+    .navbar .logo {
+        margin-bottom: 10px;
+    }
+
+    .navbar span {
+        display: block;
+        margin: 10px 0;
+        text-align: center;
+        font-size: 16px !important;
+    }
+
+    .navbar ul {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        align-items: center;
+    }
+
+    .navbar ul li {
+        margin: 8px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .navbar ul li a,
+    .navbar ul li a.ctn {
+        display: block;
+        width: 90%;
+        margin: 0 auto;
+        padding: 10px 0;
+    }
+
+  
+    #themeToggle {
+        margin: 10px 0;
+        width: 50px;
+        text-align: center;
+    }
+
+    .row {
+        flex-direction: column;
+        padding: 2rem 1rem;
+    }
+
+    .header-content h1 {
+        font-size: 6vmin !important;
+        margin-top: 2rem !important;
+        text-align: center;
+    }
+
+    .header-content p {
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    .hero-img img {
+        margin: 20px auto 0;
+        display: block;
+        width: 80%;
+        height: auto;
+    }
+
+    .container {
+        flex-direction: column;
+        padding: 1.5rem;
+    }
+
+    .grid-wrapper {
+        grid-template-columns: 1fr !important;
+        grid-gap: 2rem;
+        padding: 1rem;
+    }
+
+    .services-content {
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+
+    .services-content p {
+        padding-right: 0 !important;
+    }
+
+    .circle img {
+        display: none;
+    }
+
+    
+    .numbers .num-text,
+    .numbers p {
+        padding: 1rem;
+        text-align: center;
+    }
+
+    .mockup-img img {
+        margin: 20px auto;
+        display: block;
+        width: 90%;
+        height: auto;
+    }
+
+
+    .learnmore,
+    .ctn {
+        width: 90%;
+        max-width: 250px;
+        margin: 10px auto;
+        display: block;
+        padding: 10px 0;
+        text-align: center;
+    }
+
+   
+    .grid-box h1 {
+        font-size: 14px !important;
+    }
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   background: var(--gradient-4);
+   color: whitesmoke;
+   text-align: center;
+   width: 100%;
+   height: 100px;
+    
+}
+.nav-list li:hover{
+    background: linear-gradient(to bottom right, rgb(255, 207, 145),rgb(255, 111, 92));
+    color: whitesmoke;
+    border-radius: 10px;
+   
+}
+
 </style>
 <body>
     <header>
         <nav class="navbar">
+
+            
             
             <img src="images/space-satellite_11748028.png" alt="" class="logo" > 
            <span style="color: whitesmoke; margin-top: 30px; font-size: 15px; font-weight: 700;"> Satellite Internet </span>
@@ -240,7 +634,15 @@ header {
                 <li><a href="#">Benefits</a></li>
                 <li><a href="#">Challenges</a></li>
                  <li><a class="ctn" href="#">Contact Us</a></li>
+
+                   <li>
+    <a href="#" id="themeToggle" class="ctn">
+        <i class="fa fa-moon-o"></i>
+    </a>
+</li>
             </ul>
+
+          
         </nav>
         <div class="row">
             <div class="header-content">
@@ -258,19 +660,19 @@ header {
         <div class="container">
             <div class="grid-wrapper">
                 <div class="grid-box mobileapp">
-                    <img src="images/space-satellite_11748028.png"  alt="">
+                    <img src="images/bridge.jpg"  alt="">
                     <h1>Bridging the Digital Divide</h1>
                 </div>
                 <div class="grid-box webdesign">
-                    <img src="images/space-satellite_11748028.png"  alt="">
+                    <img src="images/eco.jpg"  alt="">
                     <h1>Economic Growth & Digital Empowerment</h1>
                 </div>
                 <div class="grid-box marketing">
-                    <img src="images/space-satellite_11748028.png"   alt="">
+                    <img src="images/security.png"   alt="">
                     <h1>National Security & Defence</h1>
                 </div>
                 <div class="grid-box branding">
-                    <img src="images/space-satellite_11748028.png"  alt="">
+                    <img src="images/m.jpg"  alt="">
                     <h1>Disaster Management</h1>
                 </div>
             </div>
@@ -284,5 +686,54 @@ header {
             </div>
         </div>
     </section>
+    
+    <section class="numbers">
+        <h1 class="num-text">Why Satellite Internet in India?</h1>
+        <p>India is creating supportive policies to encourage private players (like Starlink, OneWeb) and indigenous development, balancing innovation with security and spectrum management, as highlighted in pib.gov.in, orfonline.org, and Internet Governance Project. </p>
+        <div class="container">
+            <div class="grid-wrapper">
+                <div class="grid-box hpyClients">
+                    <h1>Digital Inclusion</h1>
+                    <h2>Connects underserved villages, islands, and border areas where fiber/cable is difficult.</h2>
+                </div>
+                <div class="grid-box prjcompleted">
+                    <h1>Bridging the Divide</h1>
+                    <h2>Complements 4G/5G, which is less prevalent in rural zones.</h2>
+                </div>
+                <div class="grid-box runnigprj ">
+                    <h1>Disaster Resilience</h1>
+                    <h2>Ensures continuity during natural calamities.</h2>
+                </div>
+                <div class="grid-box designs">
+                    <h1>Future-Ready</h1>
+                    <h2>Supports emerging tech like 5G and advanced digital services. </h2>
+                </div>
+            </div>
+            <div class="mockup-img"></div>
+            <img src="images/satellite-graphic-3.avif" >
+        </div>
+    </section>
+
+    <footer>
+    Created By Aditya
+</footer>
+
+    <script>
+    const toggleBtn = document.getElementById("themeToggle");
+
+    toggleBtn.addEventListener("click", function(e){
+        e.preventDefault();
+        document.body.classList.toggle("dark-theme");
+
+        const icon = toggleBtn.querySelector("i");
+        if(document.body.classList.contains("dark-theme")){
+            icon.classList.remove("fa-moon-o");
+            icon.classList.add("fa-sun-o");
+        } else {
+            icon.classList.remove("fa-sun-o");
+            icon.classList.add("fa-moon-o");
+        }
+    });
+</script>
 </body>
 </html>
